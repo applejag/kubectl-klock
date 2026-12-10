@@ -9,7 +9,7 @@ go 1.27.2
 require (
 	github.com/charmbracelet/bubbles v1.0.0
 	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/gookit/color v1.6.3
 	github.com/knadh/koanf/providers/env v1.1.0
